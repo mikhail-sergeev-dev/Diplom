@@ -1,0 +1,15 @@
+{
+  "SECRET_KEY": "CHANGE_ME_TO_A_LONG_RANDOM_STRING",
+  "DATABASES": {
+    "default": {
+      "ENGINE": "django.db.backends.postgresql",
+      "NAME": "shop",
+      "USER": "shop",
+      "PASSWORD": "CHANGE_ME",
+      "HOST": "127.0.0.1",
+      "PORT": "5432"
+    }
+  },
+  "EMAIL_HOST_USER": "your-account@yandex.ru",
+  "EMAIL_HOST_PASSWORD": "CHANGE_ME"
+}

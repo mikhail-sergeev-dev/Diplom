@@ -17,12 +17,12 @@ import json
 from django.urls import reverse_lazy
 
 
-json_file_path = r'C:\Users\smdmi\OneDrive\Desktop\DiplomMAIN\Diplom\config.json'
-
-with open(json_file_path, 'r') as json_file:
-    data = json.load(json_file)
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
+config_path = Path(os.getenv("DJANGO_CONFIG", BASE_DIR.parent / "config.json"))
+with config_path.open("r", encoding="utf-8") as json_file:
+    data = json.load(json_file)
+
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media/')
 
